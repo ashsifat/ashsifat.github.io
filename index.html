@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ashrarul Haq Sifat (Ash)</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        header {
+            background: #fff;
+            padding: 60px 0 40px;
+            border-bottom: 1px solid #e5e5e5;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: #1a1a1a;
+        }
+
+        .subtitle {
+            font-size: 1.2rem;
+            color: #666;
+            margin-bottom: 25px;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 20px;
+            margin-top: 25px;
+        }
+
+        .social-links a {
+            color: #333;
+            text-decoration: none;
+            padding: 8px 18px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            transition: all 0.2s;
+            font-size: 0.95rem;
+        }
+
+        .social-links a:hover {
+            border-color: #333;
+            background: #f9f9f9;
+        }
+
+        section {
+            padding: 50px 0;
+            border-bottom: 1px solid #e5e5e5;
+        }
+
+        section:last-of-type {
+            border-bottom: none;
+        }
+
+        h2 {
+            font-size: 1.8rem;
+            margin-bottom: 30px;
+            color: #1a1a1a;
+            font-weight: 600;
+        }
+
+        .about-text {
+            max-width: 900px;
+            font-size: 1.05rem;
+            line-height: 1.8;
+            color: #444;
+        }
+
+        .about-text p {
+            margin-bottom: 18px;
+        }
+
+        .projects-grid {
+            display: grid;
+            gap: 35px;
+            margin-top: 20px;
+        }
+
+        .project-card {
+            background: #fafafa;
+            padding: 30px;
+            border-radius: 6px;
+            border-left: 3px solid #333;
+        }
+
+        .project-header {
+            margin-bottom: 15px;
+        }
+
+        .project-title {
+            font-size: 1.3rem;
+            font-weight: 600;
+            color: #1a1a1a;
+            margin-bottom: 8px;
+        }
+
+        .project-meta {
+            font-size: 0.95rem;
+            color: #666;
+            margin-bottom: 5px;
+        }
+
+        .project-description {
+            color: #555;
+            line-height: 1.7;
+            font-size: 1rem;
+        }
+
+        .project-description ul {
+            margin-left: 20px;
+            margin-top: 12px;
+        }
+
+        .project-description li {
+            margin-bottom: 8px;
+        }
+
+        .experience-list {
+            display: grid;
+            gap: 25px;
+        }
+
+        .experience-item {
+            padding: 25px;
+            background: #fafafa;
+            border-radius: 6px;
+        }
+
+        .experience-item h3 {
+            font-size: 1.2rem;
+            margin-bottom: 8px;
+            color: #1a1a1a;
+        }
+
+        .experience-item .meta {
+            color: #666;
+            font-size: 0.95rem;
+            margin-bottom: 12px;
+        }
+
+        .experience-item p {
+            color: #555;
+            line-height: 1.7;
+        }
+
+        .highlights-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+
+        .highlight {
+            padding: 20px;
+            background: #fafafa;
+            border-radius: 6px;
+        }
+
+        .highlight h3 {
+            font-size: 1.05rem;
+            margin-bottom: 8px;
+            color: #1a1a1a;
+        }
+
+        .highlight p {
+            color: #666;
+            font-size: 0.95rem;
+            margin-bottom: 5px;
+        }
+
+        .publications-list {
+            max-width: 900px;
+        }
+
+        .publication {
+            padding: 20px;
+            margin-bottom: 18px;
+            background: #fafafa;
+            border-radius: 6px;
+        }
+
+        .publication-title {
+            font-weight: 600;
+            color: #1a1a1a;
+            margin-bottom: 8px;
+            line-height: 1.5;
+        }
+
+        .publication-details {
+            color: #666;
+            font-size: 0.95rem;
+        }
+
+        footer {
+            background: #f5f5f5;
+            text-align: center;
+            padding: 40px 0;
+            margin-top: 50px;
+        }
+
+        footer p {
+            color: #666;
+            margin-bottom: 15px;
+        }
+
+        footer .social-links {
+            justify-content: center;
+            margin-top: 20px;
+        }
+
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2rem;
+            }
+
+            h2 {
+                font-size: 1.5rem;
+            }
+
+            .social-links {
+                flex-wrap: wrap;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Ashrarul Haq Sifat (Ash)</h1>
+            <p class="subtitle">Engineer, Researcher, Team Player</p>
+            <div class="social-links">
+                <a href="https://www.linkedin.com/in/ashrarulhaqsifat/" target="_blank">LinkedIn</a>
+                <a href="https://scholar.google.com/citations?user=VHPz0CIAAAAJ&hl=en&authuser=1" target="_blank">Google Scholar</a>
+                <a href="https://github.com/ashsifat" target="_blank">GitHub</a>
+            </div>
+        </div>
+    </header>
+
+    <section id="about">
+        <div class="container">
+            <h2>About</h2>
+            <div class="about-text">
+                <p>I'm a data scientist and machine learning engineer with a track record of turning complex technical challenges into production systems that deliver measurable impact. My work spans healthcare analytics, robotics, and industrial automation—where I've built ML pipelines that improved forecasting accuracy by 50%, delivered $200K in cost savings, and achieved 60% performance gains over baseline systems.</p>
+                
+                <p>Currently a Research Scientist at the Institute for Health (RWJ Barnabas Medical Center), I lead data science initiatives in the Chen Neurophysiology Lab, developing digital biomarkers and predictive models from multimodal data. Previously, I led a $1.2M NSF project at Virginia Tech on autonomous systems, managing cross-functional teams and delivering production-grade solutions on industrial robotic platforms.</p>
+                
+                <p>I hold a PhD and MS in Electrical Engineering from Virginia Tech, where I also taught for 2 years across ECE, ME, and Physics departments. I'm passionate about solving real-world problems and making ideas come to life—whether that's through cutting-edge research or hands-on engineering.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <div class="container">
+            <h2>Research & Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3 class="project-title">Computational Awareness for Autonomous Systems</h3>
+                        <p class="project-meta">NSF-funded, $1.2M | Virginia Tech | 2019-2023</p>
+                    </div>
+                    <div class="project-description">
+                        <p>Led multi-university collaboration developing next-generation autonomous systems with industry-standard safety features. Developed computational framework and safety-performance metrics for real-time systems utilizing graph/network theory, resulting in ~60% improvement over baseline schedulers.</p>
+                        <ul>
+                            <li>Conducted statistical and GIS analysis for Mapping and Localization, Planning, Model Predictive Controllers, and Task Allocation algorithms</li>
+                            <li>Implemented Object detection (YOLO, Darknet), Optical flow, and Depth estimation for interpretable AI</li>
+                            <li>Validated framework through experiments on industrial robotic platforms integrating Nvidia Jetson devices, sensors and robotic automation software</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3 class="project-title">Healthcare Analytics & Digital Biomarkers</h3>
+                        <p class="project-meta">Institute for Health, NJ | 2024-Present</p>
+                    </div>
+                    <div class="project-description">
+                        <p>Leading enterprise healthcare analytics, data engineering and predictive modeling initiatives for clinical research.</p>
+                        <ul>
+                            <li>Improved time series forecasting by ~50% for COVID fatigue prediction from wearable sensor biomarkers (PPG, EDA)</li>
+                            <li>Multimodal analysis of voice and language data, utilizing NLP and LLM (RNNs, transformers, BERT, GPT, LangGraph), assisting diagnostics and early detection of Dementia</li>
+                            <li>Developing smartphone-based aging disease monitoring and intervention platform with real-time cloud computation</li>
+                            <li>Clinical Data warehouse, ETL/ELT of SQL and NoSQL databases, CDISC and SDTM format, cloud orchestration</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3 class="project-title">Humanoid Robot State Estimation</h3>
+                        <p class="project-meta">DARPA & ONR-funded | Virginia Tech | 2017-2018</p>
+                    </div>
+                    <div class="project-description">
+                        <p>Developed ML-driven sensing systems for humanoid robot project.</p>
+                        <ul>
+                            <li>Enhanced state estimation by integrating a tactile force sensing system into the compliant foot of humanoid robots, utilizing ML models and biomimetic design of sensors</li>
+                            <li>Created sensor fusion algorithm combining IMU, force sensors, and vision data using Kalman filters and Neural networks</li>
+                            <li>Reduced cost by 200% and improved sensitivity by 30%</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3 class="project-title">Manufacturing Automation & Quality Control</h3>
+                        <p class="project-meta">Chembio Diagnostics Inc | 2023-2024</p>
+                    </div>
+                    <div class="project-description">
+                        <ul>
+                            <li>Improved efficiency for production line using Lateral Flow Device Assembly (LFDA) robots and Cognex vision tools</li>
+                            <li>Delivered $200K in potential annual savings through defect rate reduction</li>
+                            <li>Implemented statistical process control for manufacturing optimization</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="thinking">
+        <div class="container">
+            <h2>Thinking Out of the Box</h2>
+            <div class="highlights-grid">
+                <div class="highlight">
+                    <h3>Telenor Youth Forum, 2014</h3>
+                    <p>Digital Maduli: A children's drowning prevention device</p>
+                    <p><strong>Champion</strong> | Oslo, Norway</p>
+                </div>
+
+                <div class="highlight">
+                    <h3>Humanoid Robots, 2018</h3>
+                    <p>Improved State Estimation using Biomimetic Modeling</p>
+                    <p>Masters Thesis Research</p>
+                </div>
+
+                <div class="highlight">
+                    <h3>Techgirls Cybersecurity Bootcamp, 2019</h3>
+                    <p>Teaching Assistant</p>
+                    <p>Blacksburg, VA</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="experience">
+        <div class="container">
+            <h2>Professional Experience</h2>
+            <div class="experience-list">
+                <div class="experience-item">
+                    <h3>Research Scientist</h3>
+                    <p class="meta">Institute for Health, Healthcare Policy and Aging Research, NJ | 2024 - Present</p>
+                    <p>Leading enterprise healthcare analytics, data engineering and predictive modeling transformation</p>
+                </div>
+
+                <div class="experience-item">
+                    <h3>Adjunct Assistant Professor</h3>
+                    <p class="meta">NYC College of Technology, CUNY | 2025 - Present</p>
+                    <p>Teaching Data Analytics, Algorithms, Measurement and Control Systems</p>
+                </div>
+
+                <div class="experience-item">
+                    <h3>Automation Engineer II</h3>
+                    <p class="meta">Chembio Diagnostics Inc, Long Island, NY | 2023 - 2024</p>
+                </div>
+
+                <div class="experience-item">
+                    <h3>Machine Learning Researcher</h3>
+                    <p class="meta">Coordination at Scale Lab, Virginia Tech | 2019 - 2023</p>
+                </div>
+
+                <div class="experience-item">
+                    <h3>Co-op Software Control Engineer</h3>
+                    <p class="meta">Toshiba-Mitsubishi Electric Industrial Corporation, Roanoke, VA | 2019</p>
+                </div>
+
+                <div class="experience-item">
+                    <h3>System Engineer</h3>
+                    <p class="meta">Grameenphone, Telenor Group, Dhaka, Bangladesh | 2015 - 2016</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="publications">
+        <div class="container">
+            <h2>Technical Writing</h2>
+            <div class="publications-list">
+                <div class="publication">
+                    <div class="publication-title">Fatigue Forecasting in Long COVID Using Wearable Heart Rate Variability Monitoring</div>
+                    <div class="publication-details">Sifat, A.H., Chen, M. (2025) - AAPS PharmSci 360, accepted</div>
+                </div>
+
+                <div class="publication">
+                    <div class="publication-title">A Stochastic Safety-Performance Metric Enabling Computational Awareness in Autonomous Robots</div>
+                    <div class="publication-details">Sifat, A.H., Deng X, (2023) - Robotics and Automation Letters (RAL)</div>
+                </div>
+
+                <div class="publication">
+                    <div class="publication-title">Statistical Analysis of Robot Computation</div>
+                    <div class="publication-details">Sifat, A.H., Williams, R. K. (2022) - Complex and Intelligent Systems</div>
+                </div>
+
+                <div class="publication">
+                    <div class="publication-title">RTSS Industry Challenge</div>
+                    <div class="publication-details">December 2021 - Page 32</div>
+                </div>
+            </div>
+            <p style="margin-top: 25px;">
+                <a href="https://scholar.google.com/citations?user=VHPz0CIAAAAJ&hl=en&authuser=1" target="_blank" style="color: #333; text-decoration: underline;">View all publications →</a>
+            </p>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>Get in touch</p>
+            <p>If you want to chat about research, automation or anything else, don't hesitate in reaching out.</p>
+            <div class="social-links">
+                <a href="https://www.linkedin.com/in/ashrarulhaqsifat/" target="_blank">LinkedIn</a>
+                <a href="https://scholar.google.com/citations?user=VHPz0CIAAAAJ&hl=en&authuser=1" target="_blank">Google Scholar</a>
+                <a href="https://github.com/ashsifat" target="_blank">GitHub</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
